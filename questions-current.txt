@@ -1,328 +1,11 @@
-# Carbi-Trivia question list: 605 questions (written 2026-12-21)
-# Batch reserve-5: 300 questions (about 30 Once Human, about 185 other games, the rest general knowledge). Promoted from reserve to the main batch on 2026-12-21.
-# Batch reserve-6: 300 more in the same mix, kept as a buffer. Both batches are live in this file.
+# Carbi-Trivia question list: 605 questions (written 2026-12-28)
+# Batch reserve-6: 300 questions (about 30 Once Human, about 185 other games, the rest general knowledge). Promoted from reserve to the main batch on 2026-12-28.
+# Batch reserve-7: 300 more in the same mix, kept as a buffer. Both batches are live in this file.
 # Format (one per line):  Question | Correct answer / other accepted spellings | Wrong 1 | Wrong 2 | Wrong 3
 # Lines starting with # are ignored. question-history.tsv tracks every question ever used.
 # Plus 5 permanent Carbi facts that are never retired by the weekly rotation.
 
-# ===== Main batch: reserve-5 (added 2026-12-14) =====
-# --- [reserve-5] Once Human ---
-In Once Human, what is a survivor called who still holds unused Class Fragments and has not picked a class? | Free Person | Wanderer | Drifter | Outcast
-In Once Human, up to how many crops can a Gardener plant out in the wild? | 50 / Fifty | 10 | 25 | 100
-In Once Human, which status does a Gardener get in barren surroundings that slowly drains Sanity? | Desolate Erosion | Withering Curse | Dry Rot | Wasteland Fever
-In Once Human, which status slowly restores a Gardener's Sanity in fertile surroundings? | Bountiful Gift | Green Blessing | Fertile Glow | Harvest Grace
-In Once Human, the Chef class starts with a Campfire Stove and which recipe book? | Gourmet Atlas | Chef's Bible | Wasteland Menu | Kitchen Codex
-In Once Human, how many Portable Planter Boxes can a Gardener have deployed at the same time? | 3 / Three | 1 | 6 | 10
-In Once Human, a Beastmaster cannot command animals that are more than how many levels above them? | 10 / Ten | 3 | 25 | 50
-In Once Human, which starting Beast Partner is a big golden bear that acts as a wall in battle? | Misha | Shiro | Pongo | Bruno
-In Once Human, which starting Beast Partner is a green boar that is great at gathering and foraging? | Pongo | Misha | Shiro | Truffles
-In Once Human, which starting Beast Partner is a white wolf that grows stronger through battles? | Shiro | Misha | Pongo | Fang
-In Once Human, what two materials do you need to craft a Crude Pickaxe? | Wood and gravel / Gravel and wood / Wood and Gravel | Stone and string | Iron and copper | Bone and rope
-In Once Human, which portable item gives off light and dispels the Mist of Deceit? | Blaze Core Lantern / Lantern | Flare Gun | Stardust Torch | Psi Beacon
-In Once Human, which soup sharpens your vision and lets you see slightly through the Mist of Deceit? | Clarity Soup / Mist Core Clarity Soup | Fog Stew | Eagle Eye Broth | Vision Chowder
-In Once Human, which item removes heatstroke and keeps lowering your body temperature? | Cooling Patch | Ice Pack | Frost Gel | Snow Cone
-In Once Human, what happens to your Movement Speed when your Hydration is low? | It decreases / It goes down / Decreases / It drops | You get faster | It doubles | Nothing changes
-In Once Human, at what time of day does your Energy drain more slowly? | At night / Night / Nighttime | At noon | At sunrise | At sunset
-In Once Human, what do you defeat to win back some of your lost max Sanity? | Deviants / Deviant | Other players | Animals | Merchants
-In Once Human, which vehicle lets you take to the skies? | Two-Seater Aircraft / Aircraft / Plane / Airplane / Two-seater plane | Helicopter | Hot air balloon | Jetpack
-In Once Human, which buildable vehicle is a four-seater off-roader? | All-terrain Vehicle / ATV / All-Terrain Vehicle | Retro Coupe | Street Motorcycle | Trailer Head
-In Once Human, which Territory Deviation summons Mitsuko to play the piano and help your Deviants recover energy? | Rebecca / Chaos - Rebecca | Duet | Director Fox | Gazocchio
-In Once Human, which Territory Deviation can change the weather inside your territory? | Duet | Rebecca | Cattiva | Chillet
-In Once Human, which fiery Territory Deviation boosts how fast your Furnace and Electric Furnace work? | Flame Essence | Electric Eel | Duet | Gazocchio
-In Once Human, which bunny Deviation automatically gathers from shrubs and bushes in your territory? | Fetch-A-Lot Bunny | Gentleman Rabbit | Buzzy Bee | Cattiva
-In Once Human, which rabbit Deviation goes out hunting and brings back animal resources? | Gentleman Rabbit | Fetch-A-Lot Bunny | Logging Beaver | Pongo
-In Once Human, which fox Deviation can make your animals produce an extra baby when they breed? | Director Fox | Small Fox | Chillet | Doberman
-In Once Human, Doctor Raven sometimes adds flavor enhancers to which healing item? | Healing Syringes / Healing Syringe / Syringes / Syringe | Bandages | First aid kits | Energy drinks
-In Once Human, which dog breed is a Territory Deviation that follows its owner and keeps restoring their Sanity? | Doberman | Poodle | Husky | Beagle
-In Once Human, which Territory Deviation patrols your base and splits into tiny copies that shine light to dispel shadows? | Gazocchio | Rebecca | Cattiva | Duet
-In Once Human, which Dream Zone Deviation turns the items you put inside it into random new items? | Wish Box / Dream Zone: Wish Box | Mystery Crate | Gacha Machine | Lucky Chest
-In Once Human, what can a Chef rent out in the wilderness so more players can see their dishes? | Ordering Terminals / Ordering Terminal | Food trucks | Market stalls | Vending machines
-In Once Human, completing Chef dish orders earns Character EXP, Energy Links and what other reward? | Popularity | Starchrom | Stardust | Reputation
-# --- [reserve-5] Nintendo ---
-In The Legend of Zelda: Tears of the Kingdom, which ability lets Link rewind an object's movement through time? | Recall | Fuse | Ascend | Ultrahand
-In The Legend of Zelda: Tears of the Kingdom, which ability lets Link swim up through a ceiling to the floor above? | Ascend | Recall | Ultrahand | Fuse
-In Kid Icarus: Uprising, which goddess of light guides Pit? | Palutena | Medusa | Viridi | Hades
-In Star Fox, what is the name of the mad scientist ape who is Fox's main enemy? | Andross | Wolf | Pigma | Leon
-In The Legend of Zelda: Skyward Sword, what kind of giant bird does Link ride through the sky? | Loftwing / Crimson Loftwing | Helmaroc | Volvagia | Kaepora
-In Super Mario Sunshine, what water-spraying device does Mario carry on his back? | F.L.U.D.D. / FLUDD / Fludd | Poltergust | Cappy | Super Scope
-In Super Mario 64, how many Power Stars are there to collect in total? | 120 | 70 | 100 | 150
-In Paper Mario: The Thousand-Year Door, which Goomba studying archaeology joins Mario's party? | Goombella | Kooper | Bombette | Vivian
-In The Legend of Zelda: Ocarina of Time, which farm girl at Lon Lon Ranch teaches Link Epona's Song? | Malon | Saria | Ruto | Impa
-In The Legend of Zelda: Tears of the Kingdom, which ancient race built the Sky Islands? | Zonai | Sheikah | Gerudo | Rito
-In The Legend of Zelda: Echoes of Wisdom, what is the name of Zelda's glowing fairy-like companion? | Tri | Navi | Ciela | Ezlo
-In Animal Crossing: New Horizons, which sea otter trades DIY recipes for scallops? | Pascal | Gulliver | Wilbur | Kapp'n
-In Animal Crossing, which camel visits to sell rugs and wallpaper? | Saharah | Redd | Kicks | Label
-What is the name of the story mode in Super Smash Bros. Ultimate? | World of Light | Subspace Emissary | Smash Run | Adventure Mode
-In which month of 2025 did the Nintendo Switch 2 launch? | June | March | September | November
-Which 2025 Nintendo Switch 2 game lets Donkey Kong punch and smash through almost the entire world? | Donkey Kong Bananza | Donkey Kong Country Returns | Donkey Kong 64 | Mario vs. Donkey Kong
-In Metroid Prime, which visor lets Samus see the heat given off by enemies? | Thermal Visor | X-Ray Visor | Scan Visor | Combat Visor
-In The Legend of Zelda: A Link to the Past, which parallel world does Link travel to? | Dark World / The Dark World | Twilight Realm | Lorule | Termina
-In The Legend of Zelda: Majora's Mask, what is the name of the land Link visits? | Termina | Hyrule | Labrynna | Holodrum
-In The Legend of Zelda: Twilight Princess, which realm is Midna from? | Twilight Realm / The Twilight Realm | Dark World | Termina | Lorule
-In Golden Sun, what are the elemental powers the heroes use called? | Psynergy | Mana | Chakra | Ether
-In The Legend of Zelda: The Wind Waker, which island is Link's home at the start of the game? | Outset Island | Windfall Island | Dragon Roost Island | Forsaken Fortress
-# --- [reserve-5] Pokémon ---
-Besides Ghost, what is Gengar's other type? | Poison | Dark | Psychic | Fairy
-Which professor gives you your first Pokémon in Pokémon Sun and Moon? | Professor Kukui / Kukui | Professor Rowan | Professor Juniper | Professor Elm
-In Pokémon Go, which team is red and led by Candela? | Team Valor / Valor | Team Mystic | Team Instinct | Team Rocket
-Which duck Pokémon is the Water-type starter in Pokémon Scarlet and Violet? | Quaxly | Fuecoco | Sprigatito | Sobble
-Which rabbit Pokémon is the Fire-type starter in Pokémon Sword and Shield? | Scorbunny | Grookey | Sobble | Litten
-Onix evolves into which Steel-type Pokémon when traded while holding a Metal Coat? | Steelix | Scizor | Magnezone | Aggron
-Which Pokémon evolves into Slowbro when a Shellder bites its tail? | Slowpoke | Psyduck | Lapras | Poliwag
-Which Ghost-type Pokémon hides under a rag made to look like Pikachu? | Mimikyu | Gengar | Banette | Haunter
-What color is a shiny Charizard? | Black | Gold | Blue | Pink
-In Pokémon Red and Blue, who is the first Gym Leader you battle? | Brock | Misty | Lt. Surge | Erika
-Which Pokémon is a living set of keys? | Klefki | Klink | Magnemite | Honedge
-In Pokémon, which Water-type Pokémon is a huge blue whale? | Wailord | Lapras | Gyarados | Kyogre
-Which Psychic-type Pokémon evolves into Kadabra? | Abra | Ralts | Drowzee | Natu
-Which Pokémon evolves into Gengar when it is traded? | Haunter | Gastly | Misdreavus | Shuppet
-What does Metapod evolve into? | Butterfree | Beedrill | Venomoth | Dustox
-# --- [reserve-5] Minecraft ---
-In Minecraft, which item dropped by the Wither is needed to craft a beacon? | Nether Star | Dragon Egg | Heart of the Sea | Totem of Undying
-In Minecraft, which item saves you from dying if you are holding it? | Totem of Undying / Totem | Golden apple | Nether Star | Ender pearl
-In Minecraft, which fish-like mobs guard ocean monuments and shoot lasers? | Guardians / Guardian / Elder Guardian | Drowned | Squids | Phantoms
-In Minecraft, which trader mob shows up with two llamas? | Wandering Trader | Librarian | Illager | Witch
-In Minecraft, which Nether mob can walk across lava and be ridden with a saddle? | Strider / Striders | Piglin | Wither Skeleton | Enderman
-In Minecraft, which crop do you need to make bread? | Wheat | Potatoes | Carrots | Beetroot
-In Minecraft, which mob's scutes are crafted into wolf armor? | Armadillo | Turtle | Sniffer | Camel
-In Minecraft, which desert mob can carry two players on its back at once? | Camel | Llama | Horse | Strider
-In Minecraft, which block plays a musical note when you hit it or power it with redstone? | Note block | Jukebox | Bell | Dispenser
-In Minecraft, which rare Nether block do you smelt into Netherite scrap? | Ancient Debris | Nether Quartz | Glowstone | Magma Block
-In Minecraft, which pet animal makes Creepers run away? | Cat / Cats / Ocelot | Wolf | Parrot | Rabbit
-In Minecraft, which windy mob from the Trial Chambers shoots wind charges? | Breeze | Ghast | Vex | Phantom
-In Minecraft, which hostile mob lurks underwater in ocean ruins and may carry a trident? | Drowned | Guardian | Witch | Stray
-In Minecraft, which ingredient do you brew into a Potion of Water Breathing? | Pufferfish | Golden carrot | Magma cream | Ghast tear
-In Minecraft, which red-and-white mob can you shear to get mushrooms? | Mooshroom | Sheep | Goat | Pig
-# --- [reserve-5] Online games and shooters ---
-In Rainbow Six Siege, which operator smashes through walls with a sledgehammer? | Sledge | Thermite | Ash | Thatcher
-In Fortnite, what is the name of the big blue drink that fully restores health and shields? | Chug Jug | Slurp Juice | Med Kit | Shield Potion
-In Apex Legends, what are the beacons called that bring a fallen teammate back into the match? | Respawn Beacons / Respawn Beacon | Revive Towers | Rescue Flares | Return Pads
-In World of Warcraft, which blood elf demon hunter is known as the Betrayer? | Illidan / Illidan Stormrage | Kael'thas | Arthas | Garrosh
-In Overwatch, which veteran Egyptian sniper heals teammates with her biotic rifle? | Ana | Mercy | Pharah | Widowmaker
-In Apex Legends, which Legend confuses enemies with holographic decoys of himself? | Mirage | Wraith | Loba | Crypto
-In League of Legends, which tiny yordle scout plants poisonous mushrooms? | Teemo | Heimerdinger | Tristana | Ziggs
-In the show Arcane, what is the name of Jinx's older sister? | Vi / Violet | Caitlyn | Mel | Ekko
-In Team Fortress 2, which masked class sets enemies on fire with a flamethrower? | Pyro | Spy | Scout | Sniper
-In Team Fortress 2, which one-eyed Scottish class fights with sticky bombs? | Demoman / Demo | Soldier | Engineer | Heavy
-In Rocket League, which car comes as the default starter car? | Octane | Dominus | Fennec | Merc
-In Rocket League's standard competitive mode, how many players are on each team? | 3 / Three | 2 | 4 | 5
-In Halo, what are the small, squeaky Covenant aliens with methane tanks called? | Grunts / Grunt | Elites | Jackals | Hunters
-In Valorant, which agent heals herself by consuming the souls of defeated enemies? | Reyna | Sage | Viper | Fade
-In Valorant, which agent fights with toxic poison gas? | Viper | Astra | Omen | Brimstone
-Which World of Warcraft expansion introduced the Pandaren continent? | Mists of Pandaria | Cataclysm | Legion | Warlords of Draenor
-In Among Us, which map is a snowy research base on a planet? | Polus | Mira HQ | The Airship | The Skeld
-In Marvel Rivals, which Asgardian god of mischief is a playable Strategist? | Loki | Thor | Hela | Odin
-In Overwatch, which explosive-loving Australian junker throws bouncing grenades? | Junkrat | Roadhog | Junker Queen | Torbjörn
-In League of Legends, what is the name of the snowy single-lane map used for ARAM? | Howling Abyss | Summoner's Rift | Twisted Treeline | Crystal Scar
-What is the name of Dota 2's huge yearly championship tournament? | The International / TI | Worlds | The Majors | DreamHack
-In World of Warcraft: Cataclysm, which giant black dragon shattered the world? | Deathwing | Alexstrasza | Onyxia | Nefarian
-# --- [reserve-5] Sega, arcade and retro ---
-What is the real first name of Sonic's two-tailed fox friend Tails? | Miles / Miles Prower | Christopher | Maxwell | Tyler
-Which handheld console did Sega release to compete with the Game Boy? | Game Gear | Nomad | Pico | Mega Jet
-In The Legend of Zelda on the NES, what does the old man in the first cave say before giving you a sword? | It's dangerous to go alone! Take this. / It's dangerous to go alone / Its dangerous to go alone | Hey, listen! | Welcome to Hyrule! | The princess is in another castle!
-In Super Mario Bros. on the NES, what does Toad tell Mario at the end of the first castles? | Thank you Mario! But our princess is in another castle! / Our princess is in another castle / The princess is in another castle | It's dangerous to go alone! | Game over! | You saved the day!
-In Pac-Man, what are the four ghosts' names? Blinky, Pinky, Inky and who? | Clyde | Sue | Funky | Spunky
-In Mega Man 2, how many Robot Masters do you face before the Wily stages? | 8 / Eight | 6 | 10 | 12
-In which 1981 arcade game did Mario, then called Jumpman, first appear? | Donkey Kong | Mario Bros. | Popeye | Pac-Man
-In which game did the Konami Code first appear? | Gradius | Contra | Castlevania | Frogger
-Which console used credit-card-sized game cartridges called HuCards? | TurboGrafx-16 / PC Engine / TurboGrafx 16 | Neo Geo | Sega Saturn | Atari Lynx
-Which SNK console was famous for its expensive arcade-quality cartridges? | Neo Geo / Neo-Geo / Neo Geo AES | TurboGrafx-16 | 3DO | Atari Jaguar
-Which Atari console was marketed in 1993 as the first 64-bit system? | Atari Jaguar / Jaguar | Atari Lynx | Atari 7800 | Atari ST
-Which 1991 Capcom fighting game made the fighting genre explode in arcades? | Street Fighter II / Street Fighter 2 | Mortal Kombat | Final Fight | Tekken
-In the original Donkey Kong arcade game, what does DK throw down at Mario? | Barrels / Barrel | Bananas | Rocks | Coconuts
-In Bubble Bobble, the two bubble-blowing dragons are Bub and who? | Bob | Puff | Spike | Kirby
-# --- [reserve-5] PlayStation and Xbox ---
-In Halo, what is Master Chief's Spartan number? | 117 / John-117 | 343 | 007 | 101
-Which British studio developed the pirate game Sea of Thieves? | Rare | Bungie | Playground Games | Mojang
-In Death Stranding, what is the name of the delivery man played by Norman Reedus? | Sam Porter Bridges / Sam / Sam Bridges / Sam Porter | Higgs | Cliff Unger | Die-Hardman
-In Horizon Zero Dawn, what kind of creatures roam the world as giant animal-like robots? | Machines / Machine | Deviants | Synths | Sentinels
-In God of War (2018), what giant name did Atreus's mother give him? | Loki | Baldur | Thor | Tyr
-In The Last of Us Part II, which character do you play as besides Ellie? | Abby | Dina | Tess | Riley
-In Uncharted 4, what is the name of Nathan Drake's wife? | Elena Fisher / Elena | Chloe Frazer | Nadine Ross | Katherine Marlowe
-In Starfield, what is the name of the group of space explorers you join? | Constellation | Freestar Collective | United Colonies | Crimson Fleet
-In Gears of War, what is the underground enemy army called? | The Locust / Locust / Locust Horde / The Locust Horde | The Covenant | The Combine | The Flood
-In which PlayStation game series do you catch monkeys with a net? | Ape Escape | Jak and Daxter | Sly Cooper | Crash Bandicoot
-In Halo: Combat Evolved, what is the name of the human warship Master Chief is aboard at the very start? | Pillar of Autumn / The Pillar of Autumn | Infinity | Forward Unto Dawn | Spirit of Fire
-# --- [reserve-5] PC and big franchises ---
-In Skyrim, which wise old dragon lives on top of the Throat of the World? | Paarthurnax | Alduin | Odahviing | Durnehviir
-In The Witcher series, which bard is Geralt's loyal friend? | Dandelion / Jaskier | Zoltan | Vesemir | Regis
-In BioShock Infinite, what is the name of the floating city? | Columbia | Rapture | Arcadia | Elysium
-In Portal 2's co-op mode, which robot partners with Atlas? | P-Body | Wheatley | Turret | GLaDOS
-In Red Dead Redemption 2, what is the name of the outlaw gang Arthur rides with? | Van der Linde gang / Van der Linde / Van der Linde Gang | O'Driscoll Boys | Lemoyne Raiders | Del Lobos
-In Elden Ring: Shadow of the Erdtree, what is the new hidden land you explore called? | Land of Shadow / Realm of Shadow | Land of Ash | Painted World | Underworld
-In the Doom games, what is the demon-slaying hero commonly called? | Doom Slayer / Doomguy / The Doom Slayer / Slayer | Master Chief | Duke Nukem | B.J. Blazkowicz
-In Star Wars: Knights of the Old Republic, what is the name of your ship? | Ebon Hawk | Millennium Falcon | Razor Crest | Ghost
-In Resident Evil 4, what is the name of the president's daughter Leon must rescue? | Ashley / Ashley Graham | Sherry Birkin | Claire Redfield | Jill Valentine
-In Mass Effect, which turian is one of Shepard's most loyal squadmates? | Garrus / Garrus Vakarian | Wrex | Tali | Kaidan
-In Half-Life 2, which tool does Gordon Freeman use to pick up and launch objects? | Gravity Gun / Zero Point Energy Field Manipulator | Portal Gun | Crowbar | Grapple Beam
-In Skyrim, which village is attacked by Alduin at the very start of the game? | Helgen | Riverwood | Whiterun | Solitude
-In Skyrim, which city is home to the great hall Dragonsreach? | Whiterun | Solitude | Windhelm | Riften
-In Fallout 4, what is the name of your family's British robot butler? | Codsworth | Nick Valentine | Liberty Prime | Danse
-In The Witcher, what are Geralt's two swords made of? | Steel and silver / Silver and steel | Iron and gold | Bronze and copper | Glass and stone
-In The Witcher 3, what are the three swamp witches of Crookback Bog called? | The Crones / Crones / Ladies of the Wood | The Sirens | The Banshees | The Harpies
-In Cyberpunk 2077, which megacorporation's tower looms over Night City? | Arasaka | Militech | Kang Tao | Biotechnica
-In Half-Life 2, what is the alien empire that rules over Earth called? | The Combine / Combine | The Covenant | The Flood | The Locust
-In Left 4 Dead, which bloated special infected vomits on survivors? | Boomer | Hunter | Smoker | Tank
-In Portal 2, who founded Aperture Science? | Cave Johnson | Wheatley | Doug Rattmann | Gordon Freeman
-In The Sims, what does "Sul sul" mean in Simlish? | Hello / Hi | Goodbye | Thank you | I love you
-In Age of Empires, which unit chants "Wololo" to convert enemies? | Monk / Monks / Priest | Knight | Villager | Archer
-In which country is Assassin's Creed Odyssey set? | Ancient Greece / Greece | Egypt | Italy | Persia
-In Elden Ring, which boss is famous for her deadly Waterfowl Dance attack? | Malenia | Rennala | Godrick | Radahn
-In Elden Ring, which grafted demigod is the boss of Stormveil Castle? | Godrick the Grafted / Godrick | Margit | Rennala | Radahn
-In Dragon Age: Origins, what are the monstrous enemies from underground called? | Darkspawn | Reapers | Daedra | Husks
-In Tomb Raider (2013), what is the name of the island where Lara is shipwrecked? | Yamatai | Lian Yu | Isla Nublar | Skull Island
-In Monster Hunter Wilds, what are the bird-like mounts you ride across the land called? | Seikret | Palamute | Aptonoth | Moofah
-In Mass Effect, what is the name of the krogan warrior who can join Shepard's crew? | Wrex / Urdnot Wrex | Grunt | Garrus | Saren
-In Dishonored, what is the name of the plague-ridden city where the first game takes place? | Dunwall | Karnaca | Rapture | Columbia
-# --- [reserve-5] Final Fantasy and JRPGs ---
-In Final Fantasy VIII, what is the name of Squall's sword-and-gun weapon? | Gunblade | Buster Sword | Keyblade | Masamune
-In Persona 4, what is the name of the bear-costumed mascot? | Teddie | Morgana | Jack Frost | Koromaru
-In Xenoblade Chronicles, what is the name of Shulk's red future-seeing sword? | Monado | Keyblade | Aegis | Soul Edge
-In Clair Obscur: Expedition 33, what does the Paintress paint on her Monolith each year? | A number / Number / An age | A portrait | A door | A flower
-In Clair Obscur: Expedition 33, what is the yearly event called when everyone of the painted age vanishes? | Gommage / The Gommage | Erasure | Fading | Brushfall
-How many travelers can you choose from in the original Octopath Traveler? | 8 / Eight | 4 | 6 | 12
-In Final Fantasy VII Remake, what is the name of the bar Tifa runs in the slums? | Seventh Heaven / 7th Heaven | Honeybee Inn | Wall Market | Golden Saucer
-In Final Fantasy VII, which eco-rebel group does Cloud join at the start? | AVALANCHE / Avalanche | SOLDIER | The Turks | Deepground
-In Final Fantasy VII, which talking red lion-like creature joins your party? | Red XIII / Nanaki / Red 13 | Cait Sith | Vincent | Cid
-In Final Fantasy X, which young summoner does Tidus protect on her pilgrimage? | Yuna | Rikku | Lulu | Paine
-In Kingdom Hearts, what is the name of Sora's red-haired friend from Destiny Islands? | Kairi | Riku | Namine | Xion
-In Persona 3, what is the secret hour hidden between one day and the next called? | Dark Hour / The Dark Hour | Midnight Channel | Witching Hour | Twilight Zone
-Which company made Persona 5 and Metaphor: ReFantazio? | Atlus | Square Enix | Falcom | Level-5
-In Clair Obscur: Expedition 33, what are the monsters you fight called? | Nevrons / Nevron | Heartless | Shadows | Fiends
-In Dragon Quest XI, what is the hero chosen by destiny called? | The Luminary / Luminary | The Chosen One | The Lightbringer | The Starborn
-What name does Square Enix give the pixel-art-meets-3D style of Octopath Traveler? | HD-2D / HD 2D | Cel-3D | Pixel Plus | Voxel Art
-In the Ys series, what is the name of the red-haired adventurer hero? | Adol / Adol Christin | Dogi | Lloyd | Estelle
-In Final Fantasy, what is the name of the classic white magic healing spell? | Cure | Blizzard | Thunder | Bio
-In Final Fantasy, which mighty dragon is one of the most powerful recurring summons? | Bahamut | Shiva | Ifrit | Ramuh
-In Fire Emblem's weapon triangle, swords beat axes and axes beat lances; what do lances beat? | Swords / Sword | Axes | Bows | Magic
-In Chrono Trigger, which inventor girl builds the time machine experiment? | Lucca | Marle | Ayla | Robo
-# --- [reserve-5] Indie, cozy and mobile ---
-In Hollow Knight, what is the money you collect called? | Geo | Rupees | Bells | Souls
-In Subway Surfers, who chases you along the tracks? | The Inspector / Inspector / The Inspector and his dog | A bear | A robot | A ghost
-In Plants vs. Zombies, who is the zombie scientist villain? | Dr. Zomboss / Zomboss / Dr. Edgar George Zomboss | Crazy Dave | Dr. Wily | Dr. Eggman
-Slay the Spire is a roguelike all about building what? | A deck of cards / A deck / Deck / Deck of cards | A city | An army | A castle
-In which US state is the game Firewatch set? | Wyoming | Montana | Oregon | Colorado
-In Papers, Please, which fictional country do you work for as a border inspector? | Arstotzka | Kolechia | Obristan | Antegria
-In Subnautica, what is the name of the ocean planet you crash on? | 4546B / Planet 4546B | Arrakis | Pandora | LV-426
-In Terraria, which giant fleshy boss guards the underworld and unlocks Hardmode when defeated? | Wall of Flesh | Eye of Cthulhu | Skeletron | Plantera
-In Cult of the Lamb, what is the name of the stranger who gives the Lamb its crown? | The One Who Waits / One Who Waits | The Bishop | Ratau | Leshy
-In Hollow Knight, which boastful bug calls himself "the Mighty" but keeps losing fights? | Zote / Zote the Mighty | Quirrel | Cloth | Tiso
-In Hades, which god of death is Zagreus's close friend? | Thanatos | Hypnos | Charon | Hermes
-In Hades, which silent ferryman of the dead runs shops in the Underworld? | Charon | Hermes | Hypnos | Sisyphus
-In Terraria, which crown-wearing boss is a giant bouncing slime? | King Slime | Queen Bee | Plantera | Duke Fishron
-In Cuphead, which boss runs the casino and has a dice for a head? | King Dice | The Devil | Mr. Wheezy | Werner Werman
-In Stray, what is the name of the little drone that helps you? | B-12 | Wall-E | K-2SO | Bit
-In Super Meat Boy, who is Meat Boy trying to rescue? | Bandage Girl | Tofu Girl | Jelly Girl | Dr. Fetus
-In Fez, what can Gomez do to the 2D world to find hidden paths? | Rotate it / Rotate / Turn it / Spin it | Freeze it | Shrink it | Paint it
-In Braid, what can the hero Tim control to solve puzzles? | Time | Gravity | Weather | Light
-In Monument Valley, what is the name of the silent princess you guide? | Ida | Ro | Totem | Luna
-In Temple Run, what chases you after you grab the idol? | Demon monkeys / Monkeys / Evil demon monkeys | Wolves | Zombies | Bears
-In Stardew Valley, which spring festival has an egg hunt? | Egg Festival / The Egg Festival | Flower Dance | Luau | Stardew Valley Fair
-In Hades, which Olympian god of wine and parties gives Zagreus boons? | Dionysus | Ares | Apollo | Hermes
-In Celeste, what is the name of the ghost who runs the old hotel? | Mr. Oshiro / Oshiro | Theo | Granny | Madeline
-In Overcooked, which kingdom do the chefs have to save? | Onion Kingdom / The Onion Kingdom | Mushroom Kingdom | Pepper Kingdom | Cheese Kingdom
-What is unusual about Rayman's body? | He has no arms or legs / No limbs / No arms or legs / He has no limbs | He is invisible | He has wings | He is made of metal
-In Plants vs. Zombies, which explosive plant is a pair of angry cherries? | Cherry Bomb | Potato Mine | Jalapeno | Squash
-# --- [reserve-5] Gaming words and streaming ---
-When a game update makes a weapon or character weaker, what is that called? | A nerf / Nerf / Nerfed / Nerfing | A buff | A patch note | A respec
-In gaming, what does "QTE" stand for? | Quick time event / Quick-time event | Quest target entry | Quick turn engine | Quality test edition
-In shooters, what does a "K/D ratio" compare? | Kills to deaths / Kills and deaths / Kills versus deaths | Keys to doors | Knockdowns to dodges | Kits to drops
-In chat, what does "GGWP" stand for? | Good game, well played / Good game well played | Get gear, win prizes | Great goal, winning play | Go go, we push
-In games, what is it called when you repeat the same tasks over and over to level up or earn items? | Grinding / Grind | Rage quitting | Speedrunning | Modding
-In games, what does "AoE" mean when describing an attack? | Area of effect | Attack over everything | Armor of endurance | Arrow of energy
-Before a match, what does "GLHF" stand for? | Good luck, have fun / Good luck have fun | Get loot, hit fast | Great level, high five | Go left, hold fire
-What is it called when a player quits a game in anger? | Rage quitting / Rage quit / Ragequit | Ghosting | Lagging | Smurfing
-In sports and games, what does "MVP" stand for? | Most valuable player | Most victorious player | Max vision points | Main villain player
-# --- [reserve-5] Geography ---
-What is the longest river in Europe? | Volga / Volga River | Danube | Rhine | Seine
-What is the capital city of Morocco? | Rabat | Casablanca | Marrakesh | Fez
-What is the capital city of Pakistan? | Islamabad | Karachi | Lahore | Peshawar
-What is the capital city of Nigeria? | Abuja | Lagos | Kano | Ibadan
-What is the capital city of Saudi Arabia? | Riyadh | Jeddah | Mecca | Dubai
-Which country is famous for tulips, windmills and canals? | Netherlands / The Netherlands / Holland | Belgium | Denmark | Switzerland
-Which American city is nicknamed the Windy City? | Chicago | Boston | Seattle | Denver
-Which American city is nicknamed the Motor City? | Detroit | Cleveland | Pittsburgh | Chicago
-What imaginary line circles the middle of the Earth? | Equator / The Equator | Prime Meridian | Tropic of Cancer | Arctic Circle
-What is the capital city of Ukraine? | Kyiv / Kiev | Odesa | Kharkiv | Dnipro
-What is the capital city of Wales? | Cardiff | Swansea | Newport | Bristol
-What is the capital of the US state of Michigan? | Lansing | Detroit | Grand Rapids | Ann Arbor
-What is the capital of the US state of Texas? | Austin | Houston | Dallas | San Antonio
-What is the capital of the US state of New York? | Albany | New York City | Buffalo | Rochester
-What is the capital of the US state of Ohio? | Columbus | Cleveland | Cincinnati | Toledo
-# --- [reserve-5] Science and nature ---
-Which element has the chemical symbol Pb? | Lead | Platinum | Phosphorus | Palladium
-Which blood type is known as the universal donor? | O negative / O- / O neg | AB positive | A positive | B positive
-What is the scientific study of earthquakes called? | Seismology | Meteorology | Astronomy | Botany
-What is the main ingredient used to make glass? | Sand / Silica | Clay | Iron | Plastic
-What color is the skin underneath a polar bear's white fur? | Black | Pink | Gray | Blue
-Which scale is used to rank how hard minerals are? | Mohs scale / Mohs / Mohs hardness scale | Richter scale | Kelvin scale | Beaufort scale
-What is the name for animals that eat only plants? | Herbivores / Herbivore | Carnivores | Omnivores | Insectivores
-What is the nearest large spiral galaxy to the Milky Way? | Andromeda / Andromeda Galaxy | Triangulum | Sombrero | Whirlpool
-What is the pH of pure water? | 7 / Seven | 0 | 3 | 14
-Which organ makes bile to help digest fat? | Liver | Kidneys | Pancreas | Spleen
-Which tiny particles in an atom have a negative charge? | Electrons / Electron | Protons | Neutrons | Photons
-How many eyes does a honeybee have? | 5 / Five | 2 | 4 | 8
-What is the chemical formula for table salt? | NaCl | H2O | CO2 | CaCO3
-What is the outermost solid layer of the Earth called? | Crust / The crust | Mantle | Core | Magma
-Which flightless bird is a national symbol of New Zealand? | Kiwi | Emu | Ostrich | Penguin
-What is a female deer called? | Doe | Hen | Mare | Nanny
-Which lizard is famous for changing color and moving its eyes separately? | Chameleon | Iguana | Gecko | Newt
-# --- [reserve-5] History, books and movies ---
-In Harry Potter, which Hogwarts house is Luna Lovegood sorted into? | Ravenclaw | Hufflepuff | Gryffindor | Slytherin
-In The Lord of the Rings, what is the name of Frodo's loyal gardener friend? | Samwise Gamgee / Sam / Samwise / Sam Gamgee | Merry | Pippin | Bilbo
-In The Hobbit, what is the name of the dragon guarding the treasure in the Lonely Mountain? | Smaug | Drogon | Toothless | Saphira
-In Back to the Future, which car does Doc Brown turn into a time machine? | DeLorean / DeLorean DMC-12 | Mustang | Corvette | Camaro
-Which civilization built the city of Tenochtitlan, where Mexico City stands today? | Aztecs / Aztec / Mexica | Inca | Maya | Olmec
-Which Egyptian boy king's nearly untouched tomb was discovered in 1922? | Tutankhamun / King Tut / Tut / Tutankhamen | Ramesses II | Cleopatra | Khufu
-In The Incredibles, what is the name of the tiny superhero fashion designer? | Edna Mode / Edna | Mirage | Frozone | Syndrome
-In Ratatouille, what is the name of the rat who dreams of being a chef? | Remy | Emile | Linguini | Gusteau
-In Pixar's Coco, what is the name of the boy who wants to be a musician? | Miguel | Héctor | Ernesto | Dante
-In the 2025 Netflix movie KPop Demon Hunters, what is the name of the demon boy band? | Saja Boys | Huntrix | Stray Kids | Big Bang
-Which famous Italian explorer gave his name to the Americas? | Amerigo Vespucci / Vespucci | Christopher Columbus | Marco Polo | John Cabot
-In which city was the RMS Titanic built? | Belfast | Liverpool | Southampton | Glasgow
-Who wrote Where the Wild Things Are? | Maurice Sendak | Eric Carle | Roald Dahl | Beatrix Potter
-In Percy Jackson and the Olympians, Percy is the son of which Greek god? | Poseidon | Zeus | Hades | Apollo
-Who is the Greek goddess of wisdom? | Athena | Aphrodite | Hera | Artemis
-Who is the Roman god of war? | Mars | Jupiter | Neptune | Vulcan
-What was the name of the first artificial satellite, launched in 1957? | Sputnik / Sputnik 1 | Explorer 1 | Vostok 1 | Apollo 1
-Who was the main author of the Declaration of Independence? | Thomas Jefferson / Jefferson | George Washington | Benjamin Franklin | John Adams
-What picture-based writing system did the ancient Egyptians use? | Hieroglyphs / Hieroglyphics | Runes | Cuneiform | Kanji
-In Zootopia, what is the name of the bunny police officer? | Judy Hopps / Judy | Nick Wilde | Bellwether | Clawhauser
-In Star Wars, which desert planet is Luke Skywalker's home? | Tatooine | Naboo | Hoth | Endor
-In How to Train Your Dragon, what is the name of Hiccup's dragon? | Toothless | Stormfly | Hookfang | Meatlug
-In Finding Nemo, which great white shark says "Fish are friends, not food"? | Bruce | Chum | Anchor | Jaws
-In Toy Story 3, what is the name of the strawberry-scented bear who runs Sunnyside Daycare? | Lotso / Lots-o'-Huggin' Bear | Stinky Pete | Big Baby | Ken
-In Mulan, what is the name of the small dragon who protects Mulan? | Mushu | Cri-Kee | Khan | Shan Yu
-In Lilo & Stitch, what is Stitch's experiment number? | 626 | 627 | 221 | 316
-Who created Captain Underpants and Dog Man? | Dav Pilkey | Jeff Kinney | Roald Dahl | Mo Willems
-Who wrote the Goosebumps book series? | R. L. Stine / R.L. Stine / RL Stine | Jeff Kinney | Roald Dahl | Lemony Snicket
-# --- [reserve-5] Sports, food and numbers ---
-What is sushi rice traditionally seasoned with? | Vinegar / Rice vinegar | Soy sauce | Lemon juice | Honey
-Which country is famous for poutine, fries topped with cheese curds and gravy? | Canada | France | Belgium | Ireland
-In which sport do teams from Europe and the USA compete for the Ryder Cup? | Golf | Tennis | Sailing | Cricket
-Which city hosted the 2024 Summer Olympics? | Paris | Tokyo | Los Angeles | London
-How many players does a volleyball team have on the court at once? | 6 / Six | 5 | 7 | 9
-How many innings are in a standard Major League Baseball game? | 9 / Nine | 7 | 10 | 12
-What is the highest possible score in a game of ten-pin bowling? | 300 | 200 | 250 | 500
-What is the highest score you can get with three darts? | 180 | 150 | 200 | 120
-Which pasta shape is named after the Italian word for butterflies? | Farfalle | Penne | Rigatoni | Orzo
-What is the Japanese dish of thinly sliced raw fish served without rice? | Sashimi | Tempura | Ramen | Udon
-Which Mexican dish is corn dough steamed inside a corn husk? | Tamale / Tamales | Taco | Burrito | Quesadilla
-What is the next prime number after 7? | 11 | 9 | 13 | 10
-How many periods are in a standard ice hockey game? | 3 / Three | 2 | 4 | 5
-Which swimmer has won the most Olympic medals of all time? | Michael Phelps / Phelps | Mark Spitz | Ryan Lochte | Ian Thorpe
-Which country is sprinter Usain Bolt from? | Jamaica | United States | Trinidad and Tobago | Bahamas
-Which tennis tournament is played on grass courts in London? | Wimbledon | US Open | French Open | Australian Open
-In soccer, what is it called when one player scores three goals in a game? | Hat trick / Hat-trick | Triple play | Turkey | Three-peat
-Which country won the 2022 FIFA World Cup? | Argentina | France | Brazil | Croatia
-How many points is a field goal worth in American football? | 3 / Three | 1 | 2 | 6
-In which track and field event would you see a Fosbury Flop? | High jump | Pole vault | Long jump | Triple jump
-What is the name of the trophy given to the Super Bowl champion? | Vince Lombardi Trophy / Lombardi Trophy / Lombardi | Stanley Cup | Larry O'Brien Trophy | Commissioner's Trophy
-Which country is the noodle soup pho from? | Vietnam | Thailand | China | Japan
-Which cheese is used on a classic pizza Margherita? | Mozzarella | Cheddar | Parmesan | Swiss
-What ingredient makes bread dough rise? | Yeast | Salt | Sugar | Butter
-
-# ===== Reserve batch: reserve-6 (added 2026-12-21) =====
+# ===== Main batch: reserve-6 (added 2026-12-21) =====
 # --- [reserve-6] Once Human ---
 In Once Human, which octopus-like Territory Deviation extracts crude oil and helps speed up fuel refining? | Tar Pudding | Growshroom | Rain Man | Hydronaut Fish
 In Once Human, which mushroom Territory Deviation can plant and harvest crops for you in your territory? | Growshroom | Buzzy Bee | Rain Man | Fetch-A-Lot Bunny
@@ -628,6 +311,311 @@ Which mineral is the main component of bones and teeth and is also found in milk
 Which gland in the neck produces hormones that control metabolism? | Thyroid | Pituitary | Adrenal | Pancreas
 What is the process called when a solid turns directly into a gas? | Sublimation | Evaporation | Condensation | Deposition
 Which whale is the largest toothed predator and is famous for its big block-shaped head? | Sperm whale | Dolphin | Narwhal | Beluga
+
+# ===== Reserve batch: reserve-7 (added 2026-12-28) =====
+# --- [reserve-7] Once Human ---
+In Once Human, which survivor faction has its headquarters in the former oil town of Blackfell? | The Union | Mayfly | Rosetta | The Vultures
+In Once Human, which rebel organization was founded by Beyonders and techies who escaped from Rosetta? | Mayfly | The Union | The Vultures | The Column
+In Once Human, which base facility do you load Eclipse Cortexes into so they can be purified? | Stardust Filter | Fusion Pod | Compost Bin | Water Pump
+In Once Human, which material do you put into a Stardust Filter to purify it into Stardust Source? | Eclipse Cortex | Asterism | Acid | Adhesive
+In Once Human, which base facility stores food and makes it stay fresh for longer? | Fridge | Compost Bin | Brewing Barrel | Storage Crate
+In Once Human, which base facility collects rainwater for your territory? | Rainwater Collection System | Water Pump | Fridge | Compost Bin
+In Once Human, what are the powerful bosses from beyond the human world collectively called? | The Great Ones | Deviants | Deviations | Rosetta Securers
+In Once Human, which power generator only works when it is placed on contaminated ground? | Deviation Energy Generator | Biomass Generator | Solar Generator | Hydropower Generator
+In Once Human, which base facility lets you play a Whack-a-Mole minigame to win prizes? | Wish Machine | Fusion Pod | Wish Box | Ordering Terminal
+In Once Human, which Palworld creature was added as a Territory Deviation during the 2025 collaboration event? | Cattiva | Pongo | Misha | Shiro
+In Once Human, which crates found in large settlements contain blueprints for weapons or armor? | Mystical Crate | Gear Crate | Weapon Crate | Storage Crate
+In Once Human, which base facility is the first one used to cook food and other consumables? | Stove | Furnace | Fridge | Brewing Barrel
+In Once Human, which oak barrel is used to ferment and age liquids? | Brewing Barrel | Compost Bin | Fridge | Water Pump
+In Once Human, how many livestock animals can a player who is not a Beastmaster keep in their territory? | 6 | 3 | 10 | 8
+In Once Human, which furniture can you use to display the fish you caught while fishing? | Fish Tank | Fridge | Storage Crate | Animal Trough
+In Once Human, which generator burns fuel to produce electricity for your base? | Biomass Generator | Solar Generator | Hydropower Generator | Deviation Energy Generator
+In Once Human, which generator makes electricity from sunlight? | Small Solar Generator | Biomass Generator | Hydropower Generator | Deviation Energy Generator
+In Once Human, which pedal-powered vehicle uses up your hunger, thirst and stamina as you ride? | Bicycle | Street Motorcycle | Retro Coupe | All-terrain Vehicle
+In Once Human, which crafting ingredient is needed for many late-game items made with aluminum and tungsten ingots? | Acid | Adhesive | Rubber | Plastic
+In Once Human, who heads Rosetta's Special Response Team and hunts down Mayflies? | Mary | Mitsuko | Lowe | Margerie
+In Once Human, which material is mainly used to calibrate weapons and armor at the Gear Workbench? | Stardust Source | Starchrom | Asterism | Energy Links
+In Once Human, what are the multiplayer events such as Dig To Hell and Paradise Lost called? | Public Crisis Events | Prime Wars | Monoliths | Securement Silos
+In Once Human, which tool do you use to take apart facilities and furniture you find in settlements? | Recycling Tool | Disassembly Bench | Chainsaw | Pickaxe
+In Once Human, which workbench turns recycled facilities and cultural artifacts into formulas and tech points? | Tech Research Workbench | Gear Workbench | Supplies Workbench | Disassembly Bench
+In Once Human, which facility is used to breed the animals you keep for ranching? | Youngling Hut | Animal Trough | Fusion Pod | Securement Pod
+In Once Human, which throwing item is used to tranquilize wild animals so you can capture and tame them? | Tranquilizer Throwing Needle | Binding Grenade | Beast Whistle | Smoke Bomb
+In Once Human, what do Scenario Challenges reward you with as you complete their tasks? | Mitsuko's Marks | Sproutlets | Fishing Coins | Energy Links
+In Once Human, which facility is the third and final tier of stove? | Advanced Stove | Electric Stove | Campfire Stove | Hybrid Stove
+In Once Human, what do you get when you run Dirty Water through a powered Compact Water Filter? | Purified Water | Boiled Water | Polluted Water | Acid
+In Once Human, which kind of water can be collected from fresh water sources but causes nausea if you drink it unprocessed? | Dirty Water | Boiled Water | Purified Water | Polluted Water
+# --- [reserve-7] Popular video games ---
+In The Legend of Zelda: Majora's Mask, what object is about to crash into Clock Town? | The Moon | A meteor | A comet | The sun
+Which Pokémon is the legendary mascot on the cover of Pokémon X? | Xerneas | Yveltal | Zygarde | Mewtwo
+In WarioWare games, what are the super-short minigames called? | Microgames | Minigames | Nanogames | Quickgames
+In Metroid, what is the name of the planet Samus explores in the original game? | Zebes | SR388 | Tallon IV | ZDR
+In Star Fox, what is the full name of the fox who leads the Star Fox team? | Fox McCloud | Falco Lombardi | Peppy Hare | Slippy Toad
+In F-Zero, what is the name of Captain Falcon's racing machine? | Blue Falcon | Golden Fox | Wild Goose | Fire Stingray
+In Mother 3, what is the name of the young hero? | Lucas | Ness | Claus | Flint
+In Fire Emblem Engage, what is the name of the divine dragon hero you play as? | Alear | Marth | Corrin | Ike
+In The Legend of Zelda: A Link Between Worlds, what is the name of the dark mirror world of Hyrule? | Lorule | Termina | Dark World | Holodrum
+In Super Mario Sunshine, what is the name of the tropical island where the game takes place? | Isle Delfino | Delfino Plaza | Gelato Beach | Pinna Park
+In The Legend of Zelda: Breath of the Wild, what is the name of the ancient elephant Divine Beast? | Vah Ruta | Vah Rudania | Vah Medoh | Vah Naboris
+In Splatoon, what is the name of the city where Inklings hang out in the first game? | Inkopolis | Octo Valley | Splatsville | Alterna
+In Metroid Dread, what is the name of the planet where Samus is hunted by E.M.M.I. robots? | ZDR | Zebes | SR388 | Tallon IV
+In Metroid Prime, what is the name of the planet Samus explores? | Tallon IV | Zebes | SR388 | Aether
+In Star Fox, what is the name of the rival wolf pilot who leads Star Wolf? | Wolf O'Donnell | Andross | Fox McCloud | Falco Lombardi
+In EarthBound, what is the name of the alien villain? | Giygas | Porky | Ness | Master Belch
+In The Legend of Zelda: Oracle of Seasons, which land does Link visit? | Holodrum | Labrynna | Termina | Lorule
+In Star Fox 64, what is the name of Fox's home planet? | Corneria | Venom | Titania | Macbeth
+In EarthBound, what is the name of Ness's hometown? | Onett | Twoson | Threed | Fourside
+In Fire Emblem: Awakening, what is the name of the tactician who joins Chrom? | Robin | Chrom | Lucina | Frederick
+In Splatoon, which idol duo performs in the first game and is known as the Squid Sisters? | Callie and Marie | Pearl and Marina | Deep Cut | Off the Hook
+In Splatoon 2, which idol duo is known as Off the Hook? | Pearl and Marina | Callie and Marie | Deep Cut | Squid Sisters
+In Pikmin, what is the name of Olimar's home planet? | Hocotate | Koppai | PNF-404 | Giya
+In Super Mario RPG, which star warrior joins Mario's party? | Geno | Mallow | Peach | Bowser
+In Super Mario Galaxy 2, what is the name of Mario's starship shaped like his head? | Starship Mario | Comet Observatory | Star Cruiser | Galaxy Ship
+In Xenoblade Chronicles, what are the two giant titans the world is built on? | Bionis and Mechonis | Keves and Agnus | Alrest and Torna | Homs and Nopon
+In Fire Emblem: Three Houses, which house does Edelgard lead? | Black Eagles | Blue Lions | Golden Deer | Ashen Wolves
+In Pikmin, which Pikmin type can walk through water without drowning? | Blue Pikmin | Red Pikmin | Yellow Pikmin | Purple Pikmin
+In Fire Emblem, which legendary sword is often wielded by the hero Marth? | Falchion | Ragnell | Durandal | Tyrfing
+In The Legend of Zelda: Majora's Mask, which mask transforms Link into a Deku Scrub? | Deku Mask | Goron Mask | Zora Mask | Fierce Deity Mask
+In Fire Emblem, what is the name of the continent in Three Houses? | Fódlan | Tellius | Elibe | Magvel
+In Pikmin, which color Pikmin are immune to fire? | Red Pikmin | Blue Pikmin | Yellow Pikmin | White Pikmin
+In Pikmin, which type of Pikmin is immune to electricity? | Yellow Pikmin | Red Pikmin | Blue Pikmin | Rock Pikmin
+In The Legend of Zelda: Majora's Mask, which fairy companion helps Link? | Tatl | Navi | Fi | Midna
+In Fire Emblem, which lord is the hero of the original Fire Emblem game? | Marth | Roy | Ike | Chrom
+In Fire Emblem, which lord is the hero of Fire Emblem: Path of Radiance? | Ike | Roy | Marth | Chrom
+In Fire Emblem, which lord is the hero of Fire Emblem: The Binding Blade? | Roy | Eliwood | Lyn | Hector
+In Fire Emblem: Awakening, which princess is Chrom's daughter who travels from the future? | Lucina | Lissa | Emmeryn | Robin
+In Sonic Adventure 2, what is the name of the black hedgehog created as the ultimate life form? | Shadow | Silver | Sonic | Metal Sonic
+In Sonic the Hedgehog, what is the name of Dr. Eggman's robot double of Sonic? | Metal Sonic | Shadow | Silver | Mecha Knuckles
+In Sonic Rush, what is the name of the princess from another dimension who is a cat? | Blaze the Cat | Amy Rose | Rouge | Cream
+In Sonic the Hedgehog, what is the name of the bat treasure hunter? | Rouge the Bat | Blaze | Amy | Wave
+In Sonic the Hedgehog, what is the name of the rabbit who is Cream's mother? | Vanilla | Cream | Amy | Cheese
+In Jet Set Radio, what do the players do on roller skates? | Spray graffiti | Race cars | Play soccer | Fight robots
+In Crazy Taxi, what is the goal of the game? | Drive passengers to their destinations | Win races | Deliver pizzas | Escape police
+In Space Channel 5, what is the name of the reporter hero who dances to defeat aliens? | Ulala | Pudding | Jaguar | Morolian
+In NiGHTS into Dreams, what kind of creature is NiGHTS? | A jester-like nightmaren | A hedgehog | A dragon | A robot
+In Billy Hatcher and the Giant Egg, what does Billy roll around? | Giant eggs | Balls | Rocks | Barrels
+In Samba de Amigo, what instrument do players shake? | Maracas | Drums | Guitar | Tambourine
+In ChuChu Rocket!, what animals do players guide into rockets? | Mice | Cats | Rabbits | Birds
+In Ristar, what kind of hero is Ristar? | A star-shaped alien | A hedgehog | A robot | A cat
+In Shenmue, what is the name of the hero searching for his father's killer? | Ryo Hazuki | Kazuma Kiryu | Akira Yuki | Jacky Bryant
+In Virtua Fighter, what is the name of the martial artist hero? | Akira Yuki | Ryo Hazuki | Kazuma Kiryu | Jacky Bryant
+In Panzer Dragoon, what does the hero ride? | A dragon | A horse | A spaceship | A bird
+In Fantasy Zone, what is the name of the ship the player flies? | Opa-Opa | Arwing | Vic Viper | R-9
+In Puyo Puyo, what are the blob creatures you match called? | Puyos | Tetriminos | Jewels | Bubbles
+In Sonic Colors, what are the alien creatures Sonic befriends called? | Wisps | Chao | Flickies | Koco
+In Infamous, what is the name of the hero of the first game who gains electric powers? | Cole MacGrath | Delsin Rowe | Zeke | Kessler
+In Demon Souls, what is the name of the kingdom? | Boletaria | Lordran | Yharnam | Drangleic
+In Returnal, what is the name of the astronaut trapped in a time loop? | Selene | Samus | Ellen Ripley | Cortana
+In Jak and Daxter, what is the name of the sage who helps Jak? | Samos | Keira | Torn | Gol
+In Sly Cooper, what is the name of Sly's turtle friend who is the brains of the gang? | Bentley | Murray | Carmelita | Clockwerk
+In Sly Cooper, what is the name of the hippo who is the muscle of the gang? | Murray | Bentley | Carmelita | Clockwerk
+In Final Fantasy VIII, what is the name of the gunblade-wielding hero? | Squall Leonhart | Cloud Strife | Zidane Tribal | Tidus
+In Final Fantasy IX, what is the name of the thief hero with a monkey tail? | Zidane Tribal | Vivi | Steiner | Kuja
+In Final Fantasy X, what is the name of the blitzball player hero? | Tidus | Yuna | Wakka | Jecht
+In Final Fantasy XII, what is the name of the sky pirate? | Balthier | Vaan | Basch | Fran
+In Tales of Symphonia, what is the name of the hero? | Lloyd Irving | Colette | Genis | Kratos
+In Ni no Kuni, what is the name of the boy hero? | Oliver | Roland | Swaine | Drippy
+In Bravely Default, what is the name of the hero? | Tiz Arrior | Agnes | Ringabel | Edea
+In Suikoden, how many Stars of Destiny are gathered? | 108 | 100 | 50 | 72
+In Lunar, what is the name of the hero? | Alex | Nall | Luna | Kyle
+In Grandia, what is the name of the hero? | Justin | Feena | Sue | Gadwin
+In Legend of Mana, what do you place to create the world map? | Artifacts | Seeds | Crystals | Maps
+In Valkyrie Profile, who is the heroine who gathers souls? | Lenneth | Freya | Alicia | Silmeria
+In Golden Sun, what are the elemental spirits called? | Djinn | Espers | Personas | Summons
+In Paper Mario: The Thousand-Year Door, what is the name of the treasure Mario seeks? | Crystal Stars | Power Stars | Star Spirits | Shine Sprites
+In The Elder Scrolls, what is the name of the continent where most games take place? | Tamriel | Cyrodiil | Morrowind | Atmora
+In The Elder Scrolls III: Morrowind, what is the name of the island? | Vvardenfell | Solstheim | Summerset | Auridon
+In Divinity: Original Sin 2, what are the magic users hunted by the Magisters called? | Sourcerers | Wizards | Seekers | Godwoken
+In World of Warcraft, what is the name of the orc warchief who drinks demon blood in the lore? | Grommash Hellscream | Thrall | Garrosh | Gul'dan
+In World of Warcraft, what is the name of the Lich King who was once Arthas? | Arthas Menethil | Illidan | Kel'Thuzad | Ner'zhul
+In Dota 2, what are the two sides called? | Radiant and Dire | Blue and Red | Alliance and Horde | Light and Dark
+In Half-Life, what is the name of the alien world? | Xen | Black Mesa | City 17 | Aperture
+In Half-Life 2, what is the name of the city ruled by the Combine? | City 17 | Black Mesa | Ravenholm | Nova Prospekt
+In Content Warning, what do players film to get views? | Monsters | Ghosts | Animals | Friends
+In Destiny 2, what are the three classes? | Titan, Hunter and Warlock | Warrior, Mage and Rogue | Soldier, Scout and Medic | Knight, Archer and Mage
+In Dragon Age, what is the name of the darkspawn invasion event? | Blight | Breach | Calling | Conclave
+In Dragon Age: Inquisition, what is the name of the tear in the sky? | The Breach | The Blight | The Fade | The Veil
+In Borderlands, what is the name of the planet? | Pandora | Promethea | Eden-6 | Nekrotafeyo
+In Dishonored, what is the name of the assassin hero? | Corvo Attano | Daud | Emily Kaldwin | The Outsider
+In Prey (2017), what is the name of the space station? | Talos I | Sevastopol | Ishimura | Citadel
+In Dead Space, what is the name of the planet-cracking ship? | USG Ishimura | USG Kellion | Sprawl | Marker
+In Resident Evil, what is the name of the mansion in the first game? | Spencer Mansion | Raccoon Police Station | Baker House | Castle Dimitrescu
+In Resident Evil 2, who is the rookie police officer? | Leon S. Kennedy | Chris Redfield | Jill Valentine | Claire Redfield
+In Silent Hill 2, what is the name of the man searching for his wife? | James Sunderland | Harry Mason | Heather | Walter
+In Monster Hunter: World, what is the name of the research base? | Astera | Seliana | Kamura | Dundorma
+In Sekiro: Shadows Die Twice, what is the prosthetic arm called? | Shinobi Prosthetic | Grappling hook | Loaded axe | Kusabimaru
+In Nioh, what is the name of the blond samurai hero? | William | Hide | Tokichiro | Hanzo
+In Ghost of Tsushima, which island is invaded by the Mongols? | Tsushima | Iki | Honshu | Kyushu
+In Prince of Persia: The Sands of Time, what magical item controls time? | Dagger of Time | Sands of Time | Hourglass | Medallion
+In Beyond Good & Evil, what is the name of the reporter heroine? | Jade | Pey'j | Double H | Secundo
+In Okami, what is the name of the brush technique used to paint miracles? | Celestial Brush | Paintbrush | Divine Ink | Brush God
+In Shadow of the Colossus, what is the name of the hero? | Wander | Ico | Agro | Mono
+In Shadow of the Colossus, what is the name of Wander's horse? | Agro | Epona | Roach | Torrent
+In Gris, what does the heroine lose at the start? | Her voice | Her sight | Her memory | Her shadow
+In Shovel Knight, what is the name of the enchantress villain? | The Enchantress | Shield Knight | Black Knight | King Knight
+In Cave Story, what is the name of the robot hero? | Quote | Curly Brace | Balrog | Misery
+In Braid, what can the hero Tim do? | Rewind time | Fly | Shrink | Teleport
+In Little Nightmares II, what is the name of the boy with the paper bag? | Mono | Six | The Hunter | Thin Man
+In Don't Starve, what meter drops and causes hallucinations when low? | Sanity | Hunger | Health | Warmth
+In Kerbal Space Program, what are the little green astronauts called? | Kerbals | Aliens | Astronauts | Gnomes
+In Dune II, what is the resource harvested? | Spice | Tiberium | Gold | Oil
+In Into the Breach, what do players control? | Giant mechs | Soldiers | Tanks | Ships
+In Life is Strange, what is the name of the heroine who can rewind time? | Max Caulfield | Chloe Price | Rachel Amber | Kate Marsh
+In Life is Strange, what is the name of Max's blue-haired friend? | Chloe Price | Rachel Amber | Kate Marsh | Victoria
+In Outer Wilds, what happens every 22 minutes? | The sun explodes | The moon falls | Night begins | A storm hits
+In Subnautica: Below Zero, where does the story take place? | An arctic region of 4546B | A desert planet | A space station | A forest
+In Dave the Diver, what does Dave do at night? | Run a sushi restaurant | Sleep | Fish | Explore caves
+In Hellblade, what is the name of the Pict warrior heroine? | Senua | Dillion | Hela | Galena
+In Control, what is the name of the heroine? | Jesse Faden | Dylan | Emily Pope | Darling
+In Control, what is the name of the building? | Oldest House | Federal Bureau | The Quarry | Black Rock
+In Alan Wake, what is the name of the town? | Bright Falls | Twin Peaks | Watery | Night Springs
+In Grand Theft Auto: San Andreas, what is the name of the hero? | Carl Johnson | Tommy Vercetti | Niko Bellic | CJ's brother
+In Grand Theft Auto: Vice City, what is the name of the hero? | Tommy Vercetti | Carl Johnson | Niko Bellic | Claude
+In Sleeping Dogs, what is the name of the undercover cop hero? | Wei Shen | Jackie Ma | Winston | Pendrew
+In Judgment, what is the name of the detective hero? | Takayuki Yagami | Kazuma Kiryu | Kaito | Ryuzo
+In Persona 5, what is the codename of the protagonist? | Joker | Skull | Panther | Fox
+In Persona 3, what is the name of the android girl? | Aigis | Yukari | Fuuka | Mitsuru
+In Final Fantasy VII, what is the name of the martial artist heroine? | Tifa Lockhart | Aerith | Yuffie | Jessie
+In Final Fantasy VII, what is the name of Sephiroth's long sword? | Masamune | Buster Sword | Muramasa | Nodachi
+In Monster Hunter Rise, what are the dog companions called? | Palamutes | Palicoes | Poogie | Canyne
+In Pokémon, which legendary is the box art of Pokémon Sword? | Zacian | Zamazenta | Eternatus | Calyrex
+In Super Mario World, which cape lets Mario fly? | Cape Feather | Super Leaf | Tanooki Suit | P-Balloon
+In Xenoblade Chronicles 3, what is the name of the hero? | Noah | Mio | Shulk | Rex
+In Q*bert, what shape is the playfield? | Pyramid of cubes | Square grid | Circle | Hexagon
+In Joust, what do players ride? | Ostriches | Horses | Dragons | Birds of prey
+In Bubble Bobble, what are the heroes? | Bubble dragons | Frogs | Birds | Kids
+In Street Fighter, what is the name of the female martial artist from China? | Chun-Li | Cammy | Sakura | Juri
+In Tekken, what is the name of the Mishima family patriarch? | Heihachi Mishima | Kazuya Mishima | Jin Kazama | Jinpachi
+In Tekken, what is the name of Heihachi's grandson? | Jin Kazama | Kazuya Mishima | Lars | Lee
+In Guilty Gear, what is the name of the bounty hunter hero? | Sol Badguy | Ky Kiske | May | Millia
+In Mike Tyson's Punch-Out!!, who is the final opponent? | Mike Tyson | Little Mac | Glass Joe | King Hippo
+In Vib-Ribbon, what is the heroine? | A stick figure rabbit | A cat | A girl | A robot
+In Cut the Rope, what does Om Nom want to eat? | Candy | Fruit | Cake | Cookies
+In Honkai: Star Rail, what is the name of the pink-haired girl who travels with you? | March 7th | Himeko | Seele | Bronya
+In Wuthering Waves, what is the name of the hero? | Rover | Jiyan | Yangyang | Chixia
+In Uma Musume, what are the characters? | Horse girls | Cat girls | Robot girls | Idol boys
+In Eastward, what is the name of the miner who protects Sam? | John | Sam | William | Greenberg
+In Death's Door, what kind of creature is the hero? | A crow | A cat | A fox | A dog
+In Hades, what weapon is the first one Zagreus uses? | Stygian Blade | Eternal Spear | Shield of Chaos | Heart-Seeking Bow
+In Mega Man X, what is the name of the red swordsman? | Zero | X | Sigma | Vile
+In Castlevania, which family hunts Dracula? | Belmont | Morris | Belnades | Lecarde
+In Naruto, which game series is the fighting game? | Ultimate Ninja Storm | Budokai | FighterZ | Jump Force
+In Professor Layton, what is the name of his apprentice? | Luke Triton | Flora | Emmy | Hershel
+In Ace Attorney, what is the name of the defense attorney hero? | Phoenix Wright | Miles Edgeworth | Apollo Justice | Mia Fey
+In Ace Attorney, what is the name of the prosecutor rival? | Miles Edgeworth | Phoenix Wright | Franziska | Godot
+In Danganronpa, what kind of trials are held? | Class trials | Court trials | Sports trials | Magic trials
+In Hotel Dusk, what is the hero's job? | Former detective | Lawyer | Doctor | Writer
+In Ghost Trick, what is the name of the ghost hero? | Sissel | Lynne | Missile | Cabanela
+In The World Ends with You, what is the name of the hero? | Neku Sakuraba | Shiki | Joshua | Beat
+In The World Ends with You, where does the game take place? | Shibuya | Shinjuku | Tokyo Tower | Harajuku
+In Epic Mickey, who is the forgotten rabbit? | Oswald | Mickey | Bugs | Roger
+In Disney Illusion Island, which characters are playable? | Mickey, Minnie, Donald and Goofy | Mickey only | Disney princesses | Pixar characters
+In Psychonauts, what is the name of the psychic boy? | Razputin | Sasha | Milla | Ford
+In Brutal Legend, who voices and stars as Eddie Riggs? | Jack Black | Ozzy Osbourne | Lemmy | Rob Halford
+In Grim Fandango, what is the hero's job? | Travel agent in the land of the dead | Detective | Musician | Sailor
+In Monkey Island, what is the name of the pirate hero? | Guybrush Threepwood | LeChuck | Elaine | Stan
+In Monkey Island, what is the name of the ghost pirate villain? | LeChuck | Guybrush | Murray | Largo
+In Broken Sword, what is the name of the American hero? | George Stobbart | Nico Collard | Khan | Moerlin
+In Syberia, what is the name of the lawyer heroine? | Kate Walker | Hans Voralberg | Oscar | Helena
+In Return of the Obra Dinn, what is the hero's job? | Insurance investigator | Detective | Sailor | Captain
+In Papers, Please, what is the player's job? | Border inspector | Police officer | Clerk | Guard
+In Stardew Valley, who is the carpenter? | Robin | Lewis | Marnie | Clint
+In Stardew Valley, who runs the saloon? | Gus | Pierre | Lewis | Willy
+In Story of Seasons, what is the series formerly known as in the West? | Harvest Moon | Farm Story | Ranch Life | Stardew
+In My Time at Portia, what is the player's job? | Builder | Farmer | Miner | Chef
+In Bugsnax, what is the name of the island? | Snaktooth Island | Bug Island | Snack Island | Flavor Island
+In Streets of Rage, what is the name of the city? | Wood Oak City | Metro City | New York | Tokyo
+In Golden Axe, what is the name of the barbarian? | Ax Battler | Tyris Flare | Gilius Thunderhead | Death Adder
+In Shinobi, what is the hero's name? | Joe Musashi | Ryu Hayabusa | Hanzo | Hotsuma
+In Gauntlet, what does the game say when health is low? | Elf needs food badly | You are dying | Low health | Eat food
+In Star Fox, which studio co-developed it with Nintendo? | Argonaut | Rare | HAL | Intelligent Systems
+In Bayonetta, what does she use as weapons on her feet? | Guns | Swords | Whips | Claws
+In Tetris, which Russian folk song is the famous theme? | Korobeiniki | Kalinka | Katyusha | Troika
+# --- [reserve-7] General knowledge ---
+Which canal connects the Mediterranean Sea to the Red Sea? | Suez Canal | Panama Canal | Kiel Canal | Corinth Canal
+What is the highest mountain in Africa? | Kilimanjaro | Mount Kenya | Mount Stanley | Ras Dashen
+What particle in an atom has a negative charge? | Electron | Proton | Neutron | Photon
+What is the speed of light approximately in kilometers per second? | 300,000 | 150,000 | 30,000 | 3,000
+Who is known as the father of genetics for his pea plant experiments? | Gregor Mendel | Charles Darwin | Louis Pasteur | James Watson
+What scale measures wind speed? | Beaufort scale | Richter scale | Mohs scale | Fujita scale
+What is the process of a caterpillar becoming a butterfly called? | Metamorphosis | Hibernation | Migration | Photosynthesis
+Which insect is known for carrying heavy loads relative to its size? | Ant | Bee | Beetle | Fly
+Which animal is the largest primate? | Gorilla | Chimpanzee | Orangutan | Baboon
+Which bird is known for its wisdom? | Owl | Eagle | Crow | Raven
+Which sea creature has five arms and is not a fish? | Starfish | Octopus | Sea urchin | Crab
+What gas do plants release during photosynthesis? | Oxygen | Carbon dioxide | Nitrogen | Hydrogen
+Who was the first American woman in space? | Sally Ride | Mae Jemison | Valentina Tereshkova | Christa McAuliffe
+Who painted The Persistence of Memory, featuring melting clocks? | Salvador Dalí | Pablo Picasso | René Magritte | Joan Miró
+Who wrote Moby-Dick? | Herman Melville | Nathaniel Hawthorne | Mark Twain | Edgar Allan Poe
+Who wrote Les Misérables? | Victor Hugo | Alexandre Dumas | Gustave Flaubert | Émile Zola
+Who wrote Don Quixote? | Miguel de Cervantes | Lope de Vega | Gabriel García Márquez | Jorge Luis Borges
+Who wrote 1984? | George Orwell | Aldous Huxley | Ray Bradbury | H.G. Wells
+Who wrote The Great Gatsby? | F. Scott Fitzgerald | Ernest Hemingway | John Steinbeck | William Faulkner
+Who wrote The Old Man and the Sea? | Ernest Hemingway | F. Scott Fitzgerald | John Steinbeck | Mark Twain
+Who wrote Peter Pan? | J.M. Barrie | Lewis Carroll | Roald Dahl | A.A. Milne
+Who wrote The Chronicles of Narnia? | C.S. Lewis | J.R.R. Tolkien | Philip Pullman | Roald Dahl
+In Finding Nemo, what is the name of the forgetful blue tang? | Dory | Nemo | Marlin | Gill
+In Frozen, what is the name of Elsa's sister? | Anna | Elsa | Olaf | Kristoff
+In Beauty and the Beast, what is the name of the heroine? | Belle | Ariel | Jasmine | Cinderella
+In Peter Pan, what is the name of the island? | Neverland | Wonderland | Narnia | Oz
+In The Wizard of Oz, what color is the brick road? | Yellow | Red | Green | Blue
+In The Wizard of Oz, what does the Tin Man want? | A heart | A brain | Courage | A home
+In The Wizard of Oz, what does the Cowardly Lion want? | Courage | A brain | A heart | A home
+In Harry Potter, what is the name of Harry's best friend who is a boy? | Ron Weasley | Hermione Granger | Neville Longbottom | Draco Malfoy
+In Harry Potter, what is the name of the school? | Hogwarts | Beauxbatons | Durmstrang | Ilvermorny
+In The Lord of the Rings, what is the name of the wizard who helps Frodo? | Gandalf | Saruman | Radagast | Elrond
+In Star Wars, what is the name of the princess? | Leia | Padmé | Rey | Amidala
+In The Sound of Music, what country is the story set in? | Austria | Germany | Switzerland | France
+What is the name of the fairy in Peter Pan? | Tinker Bell | Wendy | Tiger Lily | Silvermist
+What is the name of the puppet who wants to be a real boy? | Pinocchio | Geppetto | Jiminy | Figaro
+What is the name of the bear who loves honey in the Hundred Acre Wood? | Winnie the Pooh | Paddington | Baloo | Yogi
+What is the name of the bear from Peru who wears a red hat? | Paddington | Winnie the Pooh | Baloo | Rupert
+In which city were the first modern Olympic Games held in 1896? | Athens | Paris | London | Rome
+What sport is the Tour de France? | Cycling | Running | Car racing | Skiing
+What is the name of the board game where you buy properties and pay rent? | Monopoly | Scrabble | Clue | Risk
+What is the name of the word game with letter tiles? | Scrabble | Boggle | Wordle | Monopoly
+What is the national sport of Canada? | Lacrosse and ice hockey | Baseball | Soccer | Football
+What is the national animal of Scotland? | Unicorn | Lion | Dragon | Eagle
+What colors are on the flag of Japan? | White and red | Red and blue | White and blue | Red and black
+What is the currency of most European Union countries? | Euro | Dollar | Franc | Pound
+What is the currency of Mexico? | Peso | Dollar | Real | Sol
+What language is spoken in Austria? | German | French | Italian | Dutch
+What language is spoken in Egypt? | Arabic | Persian | Turkish | Hebrew
+What language is spoken in Mexico? | Spanish | Portuguese | English | French
+What is the most spoken language in the world by total speakers? | English | Mandarin Chinese | Spanish | Hindi
+Which planet is called the Morning Star or Evening Star? | Venus | Mercury | Mars | Jupiter
+What is the name of the force that keeps planets in orbit? | Gravity | Magnetism | Friction | Electricity
+What is a light-year a measure of? | Distance | Time | Speed | Brightness
+What is the name of Earth's only natural satellite? | The Moon | Phobos | Titan | Europa
+What causes the seasons on Earth? | The tilt of Earth's axis | Distance from the Sun | The Moon | Solar flares
+What is the name of the line of 0 degrees longitude? | Prime meridian | Equator | International Date Line | Tropic of Capricorn
+What is the capital of Bangladesh? | Dhaka | Chittagong | Khulna | Sylhet
+Which musical instrument has 47 strings and 7 pedals? | Harp | Piano | Guitar | Violin
+Which instrument is Yo-Yo Ma famous for playing? | Cello | Violin | Viola | Double bass
+Which singer is known as the Queen of Pop? | Madonna | Whitney Houston | Britney Spears | Cher
+What is the highest female singing voice called? | Soprano | Alto | Tenor | Mezzo
+Which dance originated in Argentina? | Tango | Salsa | Flamenco | Samba
+Which art movement is Salvador Dalí associated with? | Surrealism | Impressionism | Cubism | Pop art
+Which art movement is Claude Monet associated with? | Impressionism | Surrealism | Cubism | Realism
+Which artist co-founded Cubism with Georges Braque? | Pablo Picasso | Salvador Dalí | Henri Matisse | Paul Cézanne
+Which element is needed for iron to rust, along with water? | Oxygen | Nitrogen | Carbon dioxide | Helium
+What is the name of the largest moon in the solar system, which orbits Jupiter? | Ganymede | Titan | Callisto | Io
+Which brothers made the first powered airplane flight in 1903? | Wright brothers | Montgolfier brothers | Lumière brothers | Grimm brothers
+How many pairs of ribs does a human usually have? | 12 | 10 | 14 | 11
+What is the largest artery in the human body? | Aorta | Carotid | Femoral artery | Pulmonary artery
+Which organ produces insulin? | Pancreas | Liver | Kidney | Stomach
+Which organ filters blood and produces urine? | Kidney | Liver | Bladder | Spleen
+What is a scientist who studies volcanoes called? | Volcanologist | Seismologist | Geologist | Meteorologist
+Which dinosaur had three horns on its face? | Triceratops | Stegosaurus | Velociraptor | Brachiosaurus
+Which dinosaur had plates along its back? | Stegosaurus | Triceratops | Ankylosaurus | Spinosaurus
+Which ancient civilization built the pyramids of Giza? | Egyptians | Romans | Greeks | Persians
+Which ancient civilization is credited with inventing democracy? | Greeks | Romans | Egyptians | Persians
+In which year did World War I begin? | 1914 | 1918 | 1939 | 1917
+Who was the leader of the Soviet Union during World War II? | Joseph Stalin | Vladimir Lenin | Nikita Khrushchev | Leon Trotsky
+Who is credited with reaching the Americas in 1492? | Christopher Columbus | Amerigo Vespucci | John Cabot | Vasco da Gama
+Who was the first person to reach the South Pole? | Roald Amundsen | Robert Scott | Ernest Shackleton | Richard Byrd
+Who climbed Mount Everest with Tenzing Norgay in 1953? | Edmund Hillary | George Mallory | Reinhold Messner | Chris Bonington
+In which ocean is Hawaii located? | Pacific Ocean | Atlantic Ocean | Indian Ocean | Arctic Ocean
+What is the capital of Belgium? | Brussels | Antwerp | Ghent | Bruges
 
 # --- Carbi facts (permanent) ---
 What band's concert did Carbi call a "religious experience"? | Sleep Token | Black Veil | The Silent Years | Imagine Dragons
